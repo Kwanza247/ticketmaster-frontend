@@ -6,13 +6,7 @@ import {
 
 import LoginPage from "../pages/auth/LoginPage";
 
-const MyTickets = () => {
-  return (
-    <h1 className="text-4xl p-10">
-      My Tickets
-    </h1>
-  );
-};
+import MyTicketsPage from "../pages/tickets/MyTicketsPage";
 
 const AppRoutes = () => {
   return (
@@ -25,7 +19,7 @@ const AppRoutes = () => {
 
         <Route
           path="/my-tickets"
-          element={<MyTickets />}
+          element={<MyTicketsPage />}
         />
       </Routes>
     </BrowserRouter>
