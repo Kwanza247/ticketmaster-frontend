@@ -6,13 +6,16 @@ import App from "./App";
 import "./index.css";
 
 import { AuthProvider } from "./context/AuthContext";
+import { Toaster } from "react-hot-toast";
 
 ReactDOM.createRoot(
-  document.getElementById("root")!
+    document.getElementById("root")!
 ).render(
-  <React.StrictMode>
-    <AuthProvider>
-      <App />
-    </AuthProvider>
-  </React.StrictMode>
+    <React.StrictMode>
+        <AuthProvider>
+            <Toaster position="top-center" />
+
+            <App />
+        </AuthProvider>
+    </React.StrictMode>
 );

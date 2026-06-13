@@ -1,6 +1,6 @@
 import api from "./api";
 
-import {
+import type {
   LoginRequest,
   LoginResponse,
 } from "../types/auth";
